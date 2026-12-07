@@ -1,5 +1,9 @@
 ﻿# Causal Inference & A/B Testing Engine
 
+![tests](https://github.com/gayatri333-ctrl/causal-inference-ab-testing-engine/actions/workflows/tests.yml/badge.svg)
+
+**[Live dashboard](https://causal-inference-ab-testing-engine-nyifjynz7fhbfu6ks6jvvk.streamlit.app/)**
+
 An end-to-end toolkit for analysing product experiments when randomisation is imperfect or impossible.
 It simulates experiments with a **known true effect**, then measures how far naive A/B comparisons,
 Propensity Score Matching (PSM), Inverse Propensity Weighting (IPW) and Synthetic Control land from the truth.
