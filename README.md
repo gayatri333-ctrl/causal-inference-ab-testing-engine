@@ -95,3 +95,20 @@ The real-data pages need `marketing_AB.csv` from the Kaggle dataset
 ## Stack
 
 Python, NumPy, pandas, SciPy, Statsmodels, scikit-learn, Plotly, Streamlit, pytest.
+## Database (PostgreSQL)
+
+Experiments, user-level assignments and outcomes, per-method estimates and the benchmark summary are stored in
+PostgreSQL (schema in `sql/schema.sql`, loader and report in `run.py`). The deployed dashboard reads the CSV
+outputs, so no database is needed to view it.
+
+```bash
+pip install -r requirements-db.txt
+# 1. Have a local PostgreSQL server running and create a database called "causal"
+# 2. Copy .env.example to .env and put your own password in it
+python run.py init          # create tables (drops existing ones)
+python run.py load          # simulate experiments and store results
+python run.py report        # read the stored estimates back with a SQL join
+```
+
+The estimates printed by `report` come from a single run per confounding level and are noisy.
+The Monte Carlo benchmark above is the reliable result.
