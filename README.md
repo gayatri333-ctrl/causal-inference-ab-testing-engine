@@ -4,6 +4,12 @@
 
 **[Live dashboard](https://causal-inference-ab-testing-engine-nyifjynz7fhbfu6ks6jvvk.streamlit.app/)**
 
+
+![Dashboard home](reports/figures/home.png)
+
+![Causal analysis: naive vs PSM vs IPW](reports/figures/causal_analysis.png)
+
+![Benchmark results](reports/figures/benchmark.png)
 An end-to-end toolkit for analysing product experiments when randomisation is imperfect or impossible.
 It simulates experiments with a **known true effect**, then measures how far naive A/B comparisons,
 Propensity Score Matching (PSM), Inverse Propensity Weighting (IPW) and Synthetic Control land from the truth.
